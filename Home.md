@@ -54,7 +54,7 @@ Bienvenidos al calendario de Eventos Técnicos/Tecnológicos para España. El si
 | [Try It](https://congresotryit.es/) | Mar 13 - Mar 17 | Madrid | https://twitter.com/tryit_upm |
 | [JS Day Canarias](https://jsdaycanarias.com/) | May 25 - May 28 | Tenerife | https://twitter.com/canariasjs |
 | [PAM](https://peopleware-agilemanagement.com/) | Jun 15 | Madrid | https://twitter.com/peoplewareagile |
-| NoCode Fest](https://www.nocodefest.es/) | Jun 16 - Jun 17 | Valencia | |
+| [NoCode Fest](https://www.nocodefest.es/) | Jun 16 - Jun 17 | Valencia | |
 | [dotNET Conference](https://dotnetconfspain.com/) | Jun 29 | Madrid | https://twitter.com/dotNetConfSpain |
 | [NOS Day](https://www.nosday.com/) | Jul 1 | Santiago | https://twitter.com/nosday |
 | [Pulpo Con](https://pulpocon.es/#home) | Sep 7 - Sep 9 | Vigo | https://twitter.com/phpulpocon |

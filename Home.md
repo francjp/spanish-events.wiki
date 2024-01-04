@@ -49,8 +49,8 @@ Bienvenidos al calendario de Eventos Técnicos/Tecnológicos para España. El si
 * [Big Things Spain](https://www.bigthingsconference.com)
 
 ## Eventos 2023
-| Conferencia | Fechas | Ciudad | Ticket | Twitter |
-| ----------- | ------ | ------ | ------ | ------- |
+| Conferencia | Fechas | Ciudad | Twitter |
+| ----------- | ------ | ------ | ------- |
 | [Try It](https://congresotryit.es/) | Mar 13 - Mar 17 | Madrid | https://twitter.com/tryit_upm |
 | [JS Day Canarias](https://jsdaycanarias.com/) | May 25 - May 28 | Tenerife | https://twitter.com/canariasjs |
 | [PAM](https://peopleware-agilemanagement.com/) | Jun 15 | Madrid | https://twitter.com/peoplewareagile |
@@ -63,7 +63,7 @@ Bienvenidos al calendario de Eventos Técnicos/Tecnológicos para España. El si
 | [VLC Testing](https://vlctesting.es/) | Sep 27 - Sep 28 | Valencia |https://twitter.com/ITI_TIC |
 | [React Alicante](https://reactalicante.es/) | Sep 28 - Sep 30 | Alicante | https://twitter.com/reactalicante |
 | [AdaLovers Conf](https://www.adaloversconf.es/) | Sep 30 | Madrid | |
-| [Industria Conectada](https://www.industriaconectada40.gob.es] | Oct 2 - Oct 3 | Málaga | https://twitter.com/IConectada40 |
+| [Industria Conectada](https://www.industriaconectada40.gob.es) | Oct 2 - Oct 3 | Málaga | https://twitter.com/IConectada40 |
 | [Global Robot Expo](https://www.ifema.es/grex-world-congress) | Oct 4 - Oct 5 | Madrid | https://twitter.com/globalrobotexpo |
 | [Morcilla Conf](http://morcillaconf.es/) | Oct 6 - Oct 7 | Burgos | https://twitter.com/morcillaconf |
 | [PyCon](https://2023.es.pycon.org) | Oct 6 - Oct 8 | Tenerife | https://twitter.com/pycones

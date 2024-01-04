@@ -2,7 +2,7 @@ Bienvenidos al calendario de Eventos Técnicos/Tecnológicos para España. El si
 
 ## Eventos 2024
 
-| Conferencia | Fechas | Ciudad | Ticket | Twitter | Página C4P | C4P Fecha límite |
+| Conferencia | Fechas | Ciudad | Ticket | Twitter | Página C4P | Cierre de C4P |
 | ---------- | ----- | ---- | ------ | ------- | -------- | ------------ |
 | [BilboStack](https://bilbostack.com/) | Jan 27 | Bilbao | 26,61€ | [@BilboStack](https://twitter.com/BilboStack) | N/A | Closed |
 | [Zurracapoteconf](https://zurracapoteconf.appspot.com/) | Mar 2 | La Rioja | ? | [@zurracapoteconf](https://twitter.com/zurracapoteconf) | N/A | N/A |
@@ -52,26 +52,26 @@ Bienvenidos al calendario de Eventos Técnicos/Tecnológicos para España. El si
 ## Eventos 2023
 | Conferencia | Fechas | Ciudad | Twitter |
 | ----------- | ------ | ------ | ------- |
-| [Try It](https://congresotryit.es/) | Mar 13 - Mar 17 | Madrid | https://twitter.com/tryit_upm |
-| [JS Day Canarias](https://jsdaycanarias.com/) | May 25 - May 28 | Tenerife | https://twitter.com/canariasjs |
-| [PAM](https://peopleware-agilemanagement.com/) | Jun 15 | Madrid | https://twitter.com/peoplewareagile |
+| [Try It](https://congresotryit.es/) | Mar 13 - Mar 17 | Madrid | [@tryit_upm](https://twitter.com/tryit_upm) |
+| [JS Day Canarias](https://jsdaycanarias.com/) | May 25 - May 28 | Tenerife | [@canariasjs](https://twitter.com/canariasjs) |
+| [PAM](https://peopleware-agilemanagement.com/) | Jun 15 | Madrid | [@peoplewareagile](https://twitter.com/peoplewareagile) |
 | [NoCode Fest](https://www.nocodefest.es/) | Jun 16 - Jun 17 | Valencia | |
-| [dotNET Conference](https://dotnetconfspain.com/) | Jun 29 | Madrid | https://twitter.com/dotNetConfSpain |
-| [NOS Day](https://www.nosday.com/) | Jul 1 | Santiago | https://twitter.com/nosday |
-| [Pulpo Con](https://pulpocon.es/#home) | Sep 7 - Sep 9 | Vigo | https://twitter.com/phpulpocon |
-| [Scala Days](https://scaladays.org/) | Sep 12 - Sep 14 | Madrid | https://twitter.com/scaladays |
-| [NSSpain](https://2023.nsspain.com/) | Sep 14 - Sep 15 | La Rioja | https://twitter.com/NSSpain |
-| [VLC Testing](https://vlctesting.es/) | Sep 27 - Sep 28 | Valencia |https://twitter.com/ITI_TIC |
-| [React Alicante](https://reactalicante.es/) | Sep 28 - Sep 30 | Alicante | https://twitter.com/reactalicante |
+| [dotNET Conference](https://dotnetconfspain.com/) | Jun 29 | Madrid | [@dotNetConfSpain](https://twitter.com/dotNetConfSpain) |
+| [NOS Day](https://www.nosday.com/) | Jul 1 | Santiago | [@nosday](https://twitter.com/nosday) |
+| [Pulpo Con](https://pulpocon.es/#home) | Sep 7 - Sep 9 | Vigo | [@phpulpocon](https://twitter.com/phpulpocon) |
+| [Scala Days](https://scaladays.org/) | Sep 12 - Sep 14 | Madrid | [@scaladays](https://twitter.com/scaladays) |
+| [NSSpain](https://2023.nsspain.com/) | Sep 14 - Sep 15 | La Rioja | [@NSSpain](https://twitter.com/NSSpain) |
+| [VLC Testing](https://vlctesting.es/) | Sep 27 - Sep 28 | Valencia | [@ITI_TIC](https://twitter.com/ITI_TIC) |
+| [React Alicante](https://reactalicante.es/) | Sep 28 - Sep 30 | Alicante | [@reactalicante](https://twitter.com/reactalicante) |
 | [AdaLovers Conf](https://www.adaloversconf.es/) | Sep 30 | Madrid | |
-| [Industria Conectada](https://www.industriaconectada40.gob.es) | Oct 2 - Oct 3 | Málaga | https://twitter.com/IConectada40 |
-| [Global Robot Expo](https://www.ifema.es/grex-world-congress) | Oct 4 - Oct 5 | Madrid | https://twitter.com/globalrobotexpo |
-| [Morcilla Conf](http://morcillaconf.es/) | Oct 6 - Oct 7 | Burgos | https://twitter.com/morcillaconf |
-| [PyCon](https://2023.es.pycon.org) | Oct 6 - Oct 8 | Tenerife | https://twitter.com/pycones
-| [Valencia Digital Summit](https://valenciadigitalsummit.com/) | Oct 26 - Oct 27 | Valencia | https://twitter.com/VDS_event |
-| [Software Crafters Barcelona](https://softwarecrafters.barcelona/) | Oct 27 - Oct 28 | Barcelona | https://twitter.com/bcnswcraft |
-| [AsturCon](https://asturcon.tech/) | Nov 10 - Nov 11 | Oviedo | https://twitter.com/asturcontech | 
-| [NetCore Conf](https://netcoreconf.com/) | Nov 17 | Madrid | https://twitter.com/netcoreconf |
-| [Jump2Digital](https://barcelonadigitaltalent.com/jump2digital-2023/) | Nov 17 | Barcelona | https://twitter.com/bdtalent |
-| [Wey Wey Web](https://www.weyweyweb.com/) | Nov 23 - Nov 24 | Málaga | https://twitter.com/WeyWeyWeb |
+| [Industria Conectada](https://www.industriaconectada40.gob.es) | Oct 2 - Oct 3 | Málaga | [@IConectada40](https://twitter.com/IConectada40) |
+| [Global Robot Expo](https://www.ifema.es/grex-world-congress) | Oct 4 - Oct 5 | Madrid | [@globalrobotexpo](https://twitter.com/globalrobotexpo) |
+| [Morcilla Conf](http://morcillaconf.es/) | Oct 6 - Oct 7 | Burgos | [@morcillaconf](https://twitter.com/morcillaconf) |
+| [PyCon](https://2023.es.pycon.org) | Oct 6 - Oct 8 | Tenerife | [@pycones](https://twitter.com/pycones) |
+| [Valencia Digital Summit](https://valenciadigitalsummit.com/) | Oct 26 - Oct 27 | Valencia | [@VDS_event](https://twitter.com/VDS_event) |
+| [Software Crafters Barcelona](https://softwarecrafters.barcelona/) | Oct 27 - Oct 28 | Barcelona | [@bcnswcraft](https://twitter.com/bcnswcraft) |
+| [AsturCon](https://asturcon.tech/) | Nov 10 - Nov 11 | Oviedo | [@asturcontech](https://twitter.com/asturcontech) | 
+| [NetCore Conf](https://netcoreconf.com/) | Nov 17 | Madrid | [@netcoreconf](https://twitter.com/netcoreconf) |
+| [Jump2Digital](https://barcelonadigitaltalent.com/jump2digital-2023/) | Nov 17 | Barcelona | [@bdtalent](https://twitter.com/bdtalent) |
+| [Wey Wey Web](https://www.weyweyweb.com/) | Nov 23 - Nov 24 | Málaga | [@WeyWeyWeb](https://twitter.com/WeyWeyWeb) |
 | [Monkey Conf](http://www.monkeyconf.es/) | Dec 2 | Online | |

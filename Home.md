@@ -16,7 +16,7 @@ Bienvenidos al calendario de Eventos Técnicos/Tecnológicos para España. El si
 | [CIO & CISO Edge España](https://cio-edge.com/espana/) | May 9 | Madrid | 200€ | No | [Application](https://www.smartsurvey.co.uk/s/SAS4PA/) | N/A |
 | [OpenExpo](https://openexpoeurope.com/es/) | May 9 | Madrid | "Free" | https://twitter.com/OpenExpoEurope | N/A | N/A |
 | [E-Show Barcelona](https://eshow.es/barcelona) | May 13 - May 14 | Barcelona | ? | https://twitter.com/eShowesp | [Formulario](https://eshow.es/barcelona/formulario-speakers) | N/A |
-| [Pamplona Software Crafters](https://pamplonaswcraft.com/) | May 17 - May 18 | Pamplona | Free | https://twitter.com/pamplonaswcraft| N/A | N/A |
+| [Pamplona Software Crafters](https://pamplonaswcraft.com/) | May 17 - May 18 | Pamplona | ? | https://twitter.com/pamplonaswcraft| N/A | N/A |
 | [La Product Conf](https://www.laproductconf.com/madrid/lpc) | May 17 | Madrid | 250€ - 350€ | No | [Typeform](https://laproductconf.typeform.com/cfs-lpcmad24-1)| N/A |
 | [Barcelona Cybersecurity Congress](https://www.barcelonacybersecuritycongress.com/) | May 21 - May 23 | Barcelona | 150€ - 695€ | https://twitter.com/bcncybercon | Paid? | N/A |
 | [IoT Solutions World Congress](https://www.iotsworldcongress.com/) | May 21 - May 23 | Barcelona | 150€ - 695€ | https://twitter.com/IOTSWC| Paid? | N/A |

@@ -4,6 +4,7 @@ Bienvenidos al calendario de Eventos Técnicos/Tecnológicos para España. El si
 
 | Conferencia | Fechas | Ciudad | Ticket | Twitter | Página C4P | Cierre de C4P |
 | ---------- | ----- | ---- | ------ | ------- | -------- | ------------ |
+| [Rooted Con](https://www.rootedcon.com/) | Jan 26 | Málaga | 200€? | [@rootedcon](https://twitter.com/rootedcon) | [Application](https://cfp.rootedcon.com/) | N/A |
 | [BilboStack](https://bilbostack.com/) | Jan 27 | Bilbao | 26,61€ | [@BilboStack](https://twitter.com/BilboStack) | N/A | Closed |
 | [Zurracapoteconf](https://zurracapoteconf.appspot.com/) | Mar 2 | La Rioja | ? | [@zurracapoteconf](https://twitter.com/zurracapoteconf) | N/A | N/A |
 | [Rooted Con](https://www.rootedcon.com/) | Mar 7 - Mar 9 | Madrid | 200€? | [@rootedcon](https://twitter.com/rootedcon) | [Application](https://cfp.rootedcon.com/) | N/A |

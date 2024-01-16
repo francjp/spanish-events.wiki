@@ -22,6 +22,7 @@ Bienvenidos al calendario de Eventos Técnicos/Tecnológicos para España. El si
 | [IoT Solutions World Congress](https://www.iotsworldcongress.com/) | May 21 - May 23 | Barcelona | 150€ - 695€ | [@IOTSWC](https://twitter.com/IOTSWC) | Paid? | N/A |
 | [Codemotion](https://conferences.codemotion.com/madrid2024/) | May 21 - May 22 | Madrid | 69€ - 250€ | [@CodemoMadrid](https://twitter.com/CodemoMadrid/) | [Sessionize](https://sessionize.com/codemotion-madrid-2024/) | Feb 8 |
 | [Es Libre](https://eslib.re/2024) | May 24 - May 25 | Valencia | Free | [@esLibre_](https://twitter.com/esLibre_) | [Formulario](https://eslib.re/2024/propuestas/) | Jan 28 |
+| [NOS Day](https://www.nosday.com/) | May 25 | Santiago | 45€ - 65€ | [@nosday](https://twitter.com/nosday) | N/A | N/A
 | [ExpoQA](http://www.expoqa.com/) | May 28 - May 30 | Madrid | 649€ - 1449€ | [@expoqa](https://twitter.com/expoqa) | [Formulario](https://www.expoqa.com/en-c4p.html#c4p) | Oct 23, 2023 |
 | [Spring IO](https://2024.springio.net) | May 30 - May 31 | Barcelona | 399€ - 579€ | [@spring_io](https://twitter.com/spring_io) | N/ A | N/A |
 | [South Summit](https://www.southsummit.co/) | Jun 5 - Jun 7 | Madrid | 165€ - 1462€ | [@south_summit](https://twitter.com/south_summit) | N/A | N/A |

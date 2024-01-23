@@ -37,6 +37,7 @@ Bienvenidos al calendario de Eventos Técnicos/Tecnológicos para España. El si
 | [Gamepolis](https://gamepolis.org/) | Jul 19 - Jul 21 | Málaga | 20€ - 50€ | [@gamepolis_org](https://twitter.com/gamepolis_org) | N/A | N/A |
 | [DrupalCamp Spain](https://2024.drupalcamp.es) | Sep 18 - Sep 20 | Benidorm | 50€ | [@drupalcampspain](https://twitter.com/drupalcampspain) | N/A | N/A |
 | [Pulpo Con](https://pulpocon.es/#home) | Sep 19 - Sep 21 | Vigo | 80€-150€ | [@phpulpocon](https://twitter.com/phpulpocon) | N/A | N/A |
+| [VLC Testing](https://vlctesting.es/) | Oct 2 - Oct 3 | Valencia | N/A | [@ITI_TIC](https://twitter.com/ITI_TIC) | N/A | [Formulario](https://vlctesting.es/call-for-speakers/) |
 | [Global Software Architecture Summit](https://gsas.io/) | Oct 14 - Oct 16 | Barcelona | 425€ | [@gsas_io](https://twitter.com/gsas_io) | [Formulario](https://docs.google.com/forms/d/e/1FAIpQLSf2PeISgsRvU1G3Q0zOAsxlGqO017lpK_Dp0EO-k0xsAYijlg/viewform) | N/A |
 | [Madrid Tech Show](https://www.madridtechshow.es/) | Oct 16 - Oct 17 | Madrid | N/A | [@MadridTechShow](https://twitter.com/MadridTechShow) | Paid/Invitation | N/A |
 | [Extremadura Digital Day](https://extremaduradigitalday.com/) | Oct 18 - Oct 19 | Cáceres | No Info | [@extredigitalday](https://twitter.com/extredigitalday) | N/A | N/A |

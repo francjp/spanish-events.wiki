@@ -10,6 +10,7 @@ Bienvenidos al calendario de Eventos Técnicos/Tecnológicos para España. El si
 | [Rooted Con](https://www.rootedcon.com/) | Mar 7 - Mar 9 | Madrid | 200€? | [@rootedcon](https://twitter.com/rootedcon) | [Application](https://cfp.rootedcon.com/) | N/A |
 | [Wasm IO](https://wasmio.tech/) | Mar 14 - Mar 15 | Barcelona | 367€ | [@wasm_io](https://twitter.com/wasm_io) | N/A | N/A |
 | [TechFest](https://t3chfest.es/) | Mar 14 - Mar 15 | Madrid | 6€ | [@t3chfest](https://twitter.com/t3chfest) | [Application](https://t3chfest.es/2024/en/call-for-talks/) | Dec 13, 2023 |
+| [NetCore Conf](https://netcoreconf.com/) | Mar 24 | Barcelona | [@netcoreconf](https://twitter.com/netcoreconf) | N/A | N/A |
 | [PyCamp España](https://pycamp.es/) | Mar 29 - Apr 1 | Girona | 250€ | [@PyCampES](https://twitter.com/PyCampES) | N/A | N/A |
 | [CommitConf](https://2024.commit-conf.com/) | Apr 19 - Apr 20 | Madrid | 39€ - 79€ | [@commitconf](https://www.twitter.com/commitconf) | [Koliseo](https://koliseo.com/commit/2024/sessions) | Nov 19, 2023 |
 | [Salmorejo Tech](https://salmorejo.tech/2024/) | Apr 26 | Cordoba | ? | [@AulaSL](https://twitter.com/AulaSL) | [Google Form](https://docs.google.com/forms/d/e/1FAIpQLSfa7lDWlcer61oS8KLqXPdAC5DdMQIvbGlfXlSd4sTI1pGfOw/viewform?fbzx=4979003875493030993) | N/A |

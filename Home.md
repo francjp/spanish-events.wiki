@@ -10,6 +10,7 @@ Bienvenidos al calendario de Eventos Técnicos/Tecnológicos para España. El si
 | [Rooted Con](https://www.rootedcon.com/) | Mar 7 - Mar 9 | Madrid | 200€? | [@rootedcon](https://twitter.com/rootedcon) | [Application](https://cfp.rootedcon.com/) | N/A |
 | [Wasm IO](https://wasmio.tech/) | Mar 14 - Mar 15 | Barcelona | 367€ | [@wasm_io](https://twitter.com/wasm_io) | N/A | N/A |
 | [TechFest](https://t3chfest.es/) | Mar 14 - Mar 15 | Madrid | 6€ | [@t3chfest](https://twitter.com/t3chfest) | [Application](https://t3chfest.es/2024/en/call-for-talks/) | Dec 13, 2023 |
+| [Try It](https://congresotryit.es/) | Mar 18 - Mar 22 | Madrid | Free? | [@tryit_upm](https://twitter.com/tryit_upm) | N/A | N/A |
 | [NetCore Conf](https://netcoreconf.com/) | Mar 24 | Barcelona | N/A | [@netcoreconf](https://twitter.com/netcoreconf) | N/A | N/A |
 | [PyCamp España](https://pycamp.es/) | Mar 29 - Apr 1 | Girona | 250€ | [@PyCampES](https://twitter.com/PyCampES) | N/A | N/A |
 | [CommitConf](https://2024.commit-conf.com/) | Apr 19 - Apr 20 | Madrid | 39€ - 79€ | [@commitconf](https://www.twitter.com/commitconf) | [Koliseo](https://koliseo.com/commit/2024/sessions) | Nov 19, 2023 |
@@ -38,10 +39,12 @@ Bienvenidos al calendario de Eventos Técnicos/Tecnológicos para España. El si
 | [Gamepolis](https://gamepolis.org/) | Jul 19 - Jul 21 | Málaga | 20€ - 50€ | [@gamepolis_org](https://twitter.com/gamepolis_org) | N/A | N/A |
 | [DrupalCamp Spain](https://2024.drupalcamp.es) | Sep 18 - Sep 20 | Benidorm | 50€ | [@drupalcampspain](https://twitter.com/drupalcampspain) | N/A | N/A |
 | [Pulpo Con](https://pulpocon.es/#home) | Sep 19 - Sep 21 | Vigo | 80€-150€ | [@phpulpocon](https://twitter.com/phpulpocon) | N/A | N/A |
+| [React Alicante](https://reactalicante.es/) | Sep 19 - Sep 21 | Alicante | 180€- | [@reactalicante](https://twitter.com/reactalicante) | [Formulario](https://docs.google.com/forms/d/e/1FAIpQLSeBKq5w-LXajztJWlndwID81qJ15h3-ehxS-JrJLyUGKRXQpQ/viewform) | Mar 31, 2024 |
 | [VLC Testing](https://vlctesting.es/) | Oct 2 - Oct 3 | Valencia | N/A | [@ITI_TIC](https://twitter.com/ITI_TIC) | [Formulario](https://vlctesting.es/call-for-speakers/) | N/A |
 | [Global Software Architecture Summit](https://gsas.io/) | Oct 14 - Oct 16 | Barcelona | 425€ | [@gsas_io](https://twitter.com/gsas_io) | [Formulario](https://docs.google.com/forms/d/e/1FAIpQLSf2PeISgsRvU1G3Q0zOAsxlGqO017lpK_Dp0EO-k0xsAYijlg/viewform) | N/A |
 | [Madrid Tech Show](https://www.madridtechshow.es/) | Oct 16 - Oct 17 | Madrid | N/A | [@MadridTechShow](https://twitter.com/MadridTechShow) | Paid/Invitation | N/A |
 | [Extremadura Digital Day](https://extremaduradigitalday.com/) | Oct 18 - Oct 19 | Cáceres | No Info | [@extredigitalday](https://twitter.com/extredigitalday) | N/A | N/A |
+| [Valencia Digital Summit](https://valenciadigitalsummit.com/) | Oct 23 - Oct 24 | Valencia | 49€-199€ | [@VDS_event](https://twitter.com/VDS_event) | [Typeform](https://vds.tech/call-for-speakers-registration/) | Jun 16, 2024 |
 | [European Blockchain Convention](https://eblockchainconvention.com/) | Nov 7 | Barcelona | 549€ - 5999€ | [@EBlockchainCon](https://twitter.com/EBlockchainCon) | N/A | N/A |
 | [World Business Forum](https://www.wobi.com/wbf-madrid/) | Nov 12 - Nov 13 | Madrid | 1295€ - 1595€ | [@wobi_en](https://twitter.com/wobi_en) | N/A | N/A |
 | [Devops Barcelona](https://devops.barcelona/) | Nov 14 - Nov 15 | Barcelona | 199€ - 349€ | [@devopsbarcelona](https://twitter.com/devopsbarcelona) | [Form](https://devops.barcelona/call-for-papers) | Jun 30 |

@@ -49,6 +49,7 @@ Bienvenidos al calendario de Eventos Técnicos/Tecnológicos para España. El si
 | [World Business Forum](https://www.wobi.com/wbf-madrid/) | Nov 12 - Nov 13 | Madrid | 1295€ - 1595€ | [@wobi_en](https://twitter.com/wobi_en) | N/A | N/A |
 | [Devops Barcelona](https://devops.barcelona/) | Nov 14 - Nov 15 | Barcelona | 199€ - 349€ | [@devopsbarcelona](https://twitter.com/devopsbarcelona) | [Form](https://devops.barcelona/call-for-papers) | Jun 30 |
 | [Tarugo Conf](https://trgcon.com) | Nov 14 - Nov 16 | Madrid | 250€ | [@tarugoconf](https://twitter.com/tarugoconf) | Invitation | N/A |
+| [Wey Wey Web](https://www.weyweyweb.com/) | Nov 21 - Nov 22 | Málaga | 150€ | [@WeyWeyWeb](https://twitter.com/WeyWeyWeb) | TBA | TBA |
 
 ## Conferencias sin fecha confirmada
 * [Valencia Tech Fest](https://vlctechfest.org/es/)

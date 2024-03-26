@@ -29,7 +29,7 @@ Bienvenidos al calendario de Eventos Técnicos/Tecnológicos para España. El si
 | [ExpoQA](http://www.expoqa.com/) | May 28 - May 30 | Madrid | 649€ - 1449€ | [@expoqa](https://twitter.com/expoqa) | [Formulario](https://www.expoqa.com/en-c4p.html#c4p) | Oct 23, 2023 |
 | [Spring IO](https://2024.springio.net) | May 30 - May 31 | Barcelona | 399€ - 579€ | [@spring_io](https://twitter.com/spring_io) | N/ A | N/A |
 | [South Summit](https://www.southsummit.co/) | Jun 5 - Jun 7 | Madrid | 165€ - 1462€ | [@south_summit](https://twitter.com/south_summit) | N/A | N/A |
-| [Valencia Tech Fest](https://vlctechfest.org/es/) | Jun 8 | Valencia | Free | [@https://twitter.com/vlctechfest](https://twitter.com/vlctechfest) | [Form](https://forms.gle/K6gybVVLLubarQoU8) | Apr 30 |
+| [Valencia Tech Fest](https://vlctechfest.org/es/) | Jun 8 | Valencia | Free | [@vlctechfest](https://twitter.com/vlctechfest) | [Form](https://forms.gle/K6gybVVLLubarQoU8) | Apr 30 |
 | [Digital Enterprise Show](https://www.des-show.com/) | Jun 11 - Jun 13 | Málaga | 90€ - 1500€ | [@DES_show](https://twitter.com/DES_show) | N/A | N/A |
 | [DevBCN](https://www.devbcn.com/) | Jun 13 - Jun 14 | Barcelona | 250€ | [@jbcnconf](https://twitter.com/jbcnconf/) | [Sessionize](https://sessionize.com/devbcn-2024/) | Apr 14 |
 | [CTO Summit](https://ctosummit.geekshubs.com/) | Jun 13 - Jun 14 | Madrid | 179€ | [@geeksctosummit](https://twitter.com/geeksctosummit) | [TypeForm](https://geekshubscrp.typeform.com/to/DaR6ZS3D?utm_source=ctosummit&utm_medium=web&utm_campaign=2024&typeform-source=ctosummit.geekshubs.com)| N/A |

@@ -54,7 +54,6 @@ Bienvenidos al calendario de Eventos Técnicos/Tecnológicos para España. El si
 | [Wey Wey Web](https://www.weyweyweb.com/) | Nov 21 - Nov 22 | Málaga | 150€ | [@WeyWeyWeb](https://twitter.com/WeyWeyWeb) | TBA | TBA |
 
 ## Conferencias sin fecha confirmada
-* [Valencia Tech Fest](https://vlctechfest.org/es/)
 * [Kudos](https://openkudos.es)
 * [NoCon](https://www.noconname.org/)
 * [Madrid Games Week](http://madridgamesweek.com/en/home-en_en/)
@@ -63,26 +62,26 @@ Bienvenidos al calendario de Eventos Técnicos/Tecnológicos para España. El si
 ## Eventos 2023
 | Conferencia | Fechas | Ciudad | Twitter |
 | ----------- | ------ | ------ | ------- |
-| [Try It](https://congresotryit.es/) | Mar 13 - Mar 17 | Madrid | [@tryit_upm](https://twitter.com/tryit_upm) |
+| [Try It*](https://congresotryit.es/) | Mar 13 - Mar 17 | Madrid | [@tryit_upm](https://twitter.com/tryit_upm) |
 | [JS Day Canarias](https://jsdaycanarias.com/) | May 25 - May 28 | Tenerife | [@canariasjs](https://twitter.com/canariasjs) |
 | [PAM](https://peopleware-agilemanagement.com/) | Jun 15 | Madrid | [@peoplewareagile](https://twitter.com/peoplewareagile) |
 | [NoCode Fest](https://www.nocodefest.es/) | Jun 16 - Jun 17 | Valencia | |
 | [dotNET Conference](https://dotnetconfspain.com/) | Jun 29 | Madrid | [@dotNetConfSpain](https://twitter.com/dotNetConfSpain) |
-| [NOS Day](https://www.nosday.com/) | Jul 1 | Santiago | [@nosday](https://twitter.com/nosday) |
-| [Pulpo Con](https://pulpocon.es/#home) | Sep 7 - Sep 9 | Vigo | [@phpulpocon](https://twitter.com/phpulpocon) |
+| [NOS Day*](https://www.nosday.com/) | Jul 1 | Santiago | [@nosday](https://twitter.com/nosday) |
+| [Pulpo Con*](https://pulpocon.es/#home) | Sep 7 - Sep 9 | Vigo | [@phpulpocon](https://twitter.com/phpulpocon) |
 | [Scala Days](https://scaladays.org/) | Sep 12 - Sep 14 | Madrid | [@scaladays](https://twitter.com/scaladays) |
 | [NSSpain](https://2023.nsspain.com/) | Sep 14 - Sep 15 | La Rioja | [@NSSpain](https://twitter.com/NSSpain) |
-| [VLC Testing](https://vlctesting.es/) | Sep 27 - Sep 28 | Valencia | [@ITI_TIC](https://twitter.com/ITI_TIC) |
-| [React Alicante](https://reactalicante.es/) | Sep 28 - Sep 30 | Alicante | [@reactalicante](https://twitter.com/reactalicante) |
+| [VLC Testing*](https://vlctesting.es/) | Sep 27 - Sep 28 | Valencia | [@ITI_TIC](https://twitter.com/ITI_TIC) |
+| [React Alicante*](https://reactalicante.es/) | Sep 28 - Sep 30 | Alicante | [@reactalicante](https://twitter.com/reactalicante) |
 | [AdaLovers Conf](https://www.adaloversconf.es/) | Sep 30 | Madrid | |
 | [Industria Conectada](https://www.industriaconectada40.gob.es) | Oct 2 - Oct 3 | Málaga | [@IConectada40](https://twitter.com/IConectada40) |
 | [Global Robot Expo](https://www.ifema.es/grex-world-congress) | Oct 4 - Oct 5 | Madrid | [@globalrobotexpo](https://twitter.com/globalrobotexpo) |
 | [Morcilla Conf](http://morcillaconf.es/) | Oct 6 - Oct 7 | Burgos | [@morcillaconf](https://twitter.com/morcillaconf) |
-| [PyCon](https://2023.es.pycon.org) | Oct 6 - Oct 8 | Tenerife | [@pycones](https://twitter.com/pycones) |
-| [Valencia Digital Summit](https://valenciadigitalsummit.com/) | Oct 26 - Oct 27 | Valencia | [@VDS_event](https://twitter.com/VDS_event) |
+| [PyCon*](https://2023.es.pycon.org) | Oct 6 - Oct 8 | Tenerife | [@pycones](https://twitter.com/pycones) |
+| [Valencia Digital Summit*](https://valenciadigitalsummit.com/) | Oct 26 - Oct 27 | Valencia | [@VDS_event](https://twitter.com/VDS_event) |
 | [Software Crafters Barcelona](https://softwarecrafters.barcelona/) | Oct 27 - Oct 28 | Barcelona | [@bcnswcraft](https://twitter.com/bcnswcraft) |
 | [AsturCon](https://asturcon.tech/) | Nov 10 - Nov 11 | Oviedo | [@asturcontech](https://twitter.com/asturcontech) | 
 | [NetCore Conf](https://netcoreconf.com/) | Nov 17 | Madrid | [@netcoreconf](https://twitter.com/netcoreconf) |
 | [Jump2Digital](https://barcelonadigitaltalent.com/jump2digital-2023/) | Nov 17 | Barcelona | [@bdtalent](https://twitter.com/bdtalent) |
-| [Wey Wey Web](https://www.weyweyweb.com/) | Nov 23 - Nov 24 | Málaga | [@WeyWeyWeb](https://twitter.com/WeyWeyWeb) |
+| [Wey Wey Web*](https://www.weyweyweb.com/) | Nov 23 - Nov 24 | Málaga | [@WeyWeyWeb](https://twitter.com/WeyWeyWeb) |
 | [Monkey Conf](http://www.monkeyconf.es/) | Dec 2 | Online | |

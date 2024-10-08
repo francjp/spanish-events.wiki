@@ -7,7 +7,7 @@ Bienvenidos al calendario de Eventos Técnicos/Tecnológicos para España. El si
 | [Jconf España](https://www.jsconf.es/) | Mar 1 | Madrid | €130 | [@midudev](https://twitter.com/midudev) | [Application](https://tally.so/r/3xyl4v) | Nov 18, 2024 |
 | [T3chFest](https://t3chfest.es/en/) | Mar 13 - Mar 14 | Madrid | €6 | [@t3chfest](https://twitter.com/t3chfest) | [Page](https://t3chfest.es/2025/en/call-for-talks) | Nov 24, 2024 |
 | [Wasm IO](https://wasmio.tech/) | Mar 27 - Mar 28 | Barcelona | €297 | [@wasm_io](https://x.com/wasm_io) | [PaperCall](https://www.papercall.io/wasmio25) | Dec 22, 2024 |
-| [CommitConf](https://2025.commit-conf.com/) | Apr 4 - Apr 5 | Madrid | €90 | [@commitconf](https://www.twitter.com/commitconf] | [Koliseo](https://koliseo.com/commit/commit-conf-2025/sessions) | Nov 10, 2024 |
+| [CommitConf](https://2025.commit-conf.com/) | Apr 4 - Apr 5 | Madrid | €90 | [@commitconf](https://www.twitter.com/commitconf) | [Koliseo](https://koliseo.com/commit/commit-conf-2025/sessions) | Nov 10, 2024 |
 | [E-Show Barcelona](https://eshow.es/barcelona) | Apr 9 - Apr 10 | Barcelona | N/A | [@eShowesp](https://twitter.com/eShowesp) | N/A | N/A |
 | [CIO & CISO Edge España](https://cio-edge.com/espana/) | May 9 | Madrid | € 200 | N/A | [Form](https://www.smartsurvey.co.uk/s/SAS4PA/) | N/A |
 | [Barcelona Cybersecurity Congress](https://www.barcelonacybersecuritycongress.com/) | May 13 - May 15 | Barcelona | N/A | [@bcncybercon](https://twitter.com/bcncybercon) | N/A | N/A |

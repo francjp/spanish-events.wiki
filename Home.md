@@ -1,5 +1,23 @@
 Bienvenidos al calendario de Eventos Técnicos/Tecnológicos para España. El siguiente es un listado (no exhaustivo ni excluyente) de eventos en España. El calendario está dividido por años.
 
+## Eventos 2025
+| Conferencia | Fechas | Ciudad | Ticket | Twitter | Página C4P | Cierre de C4P |
+| ---------- | ----- | ---- | ------ | ------- | -------- | ------------ |
+| [Bilbo Stack](https://bilbostack.com/) | Jan 25 | Bilbao | N/A | [@BilboStack](https://twitter.com/BilboStack) | N/A | N/A |
+| [Jconf España](https://www.jsconf.es/) | Mar 1 | Madrid | €130 | [@midudev](https://twitter.com/midudev) | [Application](https://tally.so/r/3xyl4v) | Nov 18, 2024 |
+| [T3chFest](https://t3chfest.es/en/) | Mar 13 - Mar 14 | Madrid | €6 | [@t3chfest](https://twitter.com/t3chfest) | [Page](https://t3chfest.es/2025/en/call-for-talks) | Nov 24, 2024 |
+| [Wasm IO](https://wasmio.tech/) | Mar 27 - Mar 28 | Barcelona | €297 | [@wasm_io](https://x.com/wasm_io) | [PaperCall](https://www.papercall.io/wasmio25) | Dec 22, 2024 |
+| [CommitConf](https://2025.commit-conf.com/) | Apr 4 - Apr 5 | Madrid | €90 | [@commitconf](https://www.twitter.com/commitconf] | [Koliseo](https://koliseo.com/commit/commit-conf-2025/sessions) | Nov 10, 2024 |
+| [E-Show Barcelona](https://eshow.es/barcelona) | Apr 9 - Apr 10 | Barcelona | N/A | [@eShowesp](https://twitter.com/eShowesp) | N/A | N/A |
+| [CIO & CISO Edge España](https://cio-edge.com/espana/) | May 9 | Madrid | € 200 | N/A | [Form](https://www.smartsurvey.co.uk/s/SAS4PA/) | N/A |
+| [Barcelona Cybersecurity Congress](https://www.barcelonacybersecuritycongress.com/) | May 13 - May 15 | Barcelona | N/A | [@bcncybercon](https://twitter.com/bcncybercon) | N/A | N/A |
+| [IoT Solutions World Congress](https://www.iotsworldcongress.com/) | May 13 - May 15 | Barcelona | N/A | [@IOTSWC](https://twitter.com/IOTSWC) | N/A | N/A |
+| [ExpoQA](http://www.expoqa.com/) | May 20 - May 22 | Madrid | €549 | [@expoqa](https://twitter.com/expoqa) | [TypeForm](https://3lkv850dndw.typeform.com/to/FRh9qle9?typeform-source=expoqa.eu) | Oct 31, 2024 |
+| [South Summit](https://www.southsummit.co/) | Jun 4 - Jun 6 | Madrid | €214 | [@south_summit](https://twitter.com/south_summit) | N/A | N/A |
+| [Digital Enterprise Summit](https://www.des-show.com) | Jun 10 - Jun 12 | Málaga | €60 | [@DES_show](https://twitter.com/DES_show) | N/A | N/A |
+| [eCongress Málaga](https://econgressmalaga.es) | Jun 20 | Málaga | €49 | [@eCongressMalaga](https://twitter.com/eCongressMalaga) | N/A | N/A |
+| [OpenSouth Code](https://www.opensouthcode.org/conferences/opensouthcode2024) | June 20 - Jun 21 | Málaga | Free | [@opensouthcode](https://twitter.com/opensouthcode) | N/A | N/A |
+
 ## Eventos 2024
 
 | Conferencia | Fechas | Ciudad | Ticket | Twitter | Página C4P | Cierre de C4P |
@@ -41,17 +59,22 @@ Bienvenidos al calendario de Eventos Técnicos/Tecnológicos para España. El si
 | [DrupalCamp Spain](https://2024.drupalcamp.es) | Sep 18 - Sep 20 | Benidorm | 50€ | [@drupalcampspain](https://twitter.com/drupalcampspain) | N/A | N/A |
 | [Pulpo Con](https://pulpocon.es/#home) | Sep 19 - Sep 21 | Vigo | 80€-150€ | [@phpulpocon](https://twitter.com/phpulpocon) | N/A | N/A |
 | [React Alicante](https://reactalicante.es/) | Sep 19 - Sep 21 | Alicante | 180€- | [@reactalicante](https://twitter.com/reactalicante) | [Formulario](https://docs.google.com/forms/d/e/1FAIpQLSeBKq5w-LXajztJWlndwID81qJ15h3-ehxS-JrJLyUGKRXQpQ/viewform) | Mar 31, 2024 |
+| [European Blockchain Convention](https://eblockchainconvention.com/) | Sep 25 - Sep 26 | Barcelona | 549€ - 5999€ | [@EBlockchainCon](https://twitter.com/EBlockchainCon) | N/A | N/A |
 | [VLC Testing](https://vlctesting.es/) | Oct 2 - Oct 3 | Valencia | N/A | [@ITI_TIC](https://twitter.com/ITI_TIC) | [Formulario](https://vlctesting.es/call-for-speakers/) | N/A |
+| [Morcilla Conf](http://morcillaconf.es/) | Oct 4 - Oct 5 | Burgos | Free? | [@morcillaconf](https://twitter.com/morcillaconf) | N/A | N/A |
 | [PyCon](https://2024.es.pycon.org/) | Oct 4 - Oct 6 | Vigo | N/A | [@pycones](https://twitter.com/pycones) | N/A | N/A |
 | [Global Software Architecture Summit](https://gsas.io/) | Oct 14 - Oct 16 | Barcelona | 425€ | [@gsas_io](https://twitter.com/gsas_io) | [Formulario](https://docs.google.com/forms/d/e/1FAIpQLSf2PeISgsRvU1G3Q0zOAsxlGqO017lpK_Dp0EO-k0xsAYijlg/viewform) | N/A |
+| [Rooted Con](https://www.rootedcon.com/) | Oct 15 - Oct 16 | Valencia | 200€? | [@rootedcon](https://twitter.com/rootedcon) | [Application](https://cfp.rootedcon.com/) | N/A |
 | [Madrid Tech Show](https://www.madridtechshow.es/) | Oct 16 - Oct 17 | Madrid | N/A | [@MadridTechShow](https://twitter.com/MadridTechShow) | Paid/Invitation | N/A |
 | [Extremadura Digital Day](https://extremaduradigitalday.com/) | Oct 18 - Oct 19 | Cáceres | No Info | [@extredigitalday](https://twitter.com/extredigitalday) | N/A | N/A |
 | [Valencia Digital Summit](https://valenciadigitalsummit.com/) | Oct 23 - Oct 24 | Valencia | 49€-199€ | [@VDS_event](https://twitter.com/VDS_event) | [Typeform](https://vds.tech/call-for-speakers-registration/) | Jun 16, 2024 |
-| [European Blockchain Convention](https://eblockchainconvention.com/) | Nov 7 | Barcelona | 549€ - 5999€ | [@EBlockchainCon](https://twitter.com/EBlockchainCon) | N/A | N/A |
+| [Software Crafters Barcelona](https://softwarecrafters.barcelona/) | Oct 25 - Oct 26 | Barcelona | €150 | [@bcnswcraft](https://twitter.com/bcnswcraft) | N/A | N/A |
+| [AsturCon](https://asturcon.tech/) | Nov 8 - Nov 9 | Oviedo | € 40 | [@asturcontech](https://twitter.com/asturcontech) | PaperCall | N/A |
 | [World Business Forum](https://www.wobi.com/wbf-madrid/) | Nov 12 - Nov 13 | Madrid | 1295€ - 1595€ | [@wobi_en](https://twitter.com/wobi_en) | N/A | N/A |
 | [Devops Barcelona](https://devops.barcelona/) | Nov 14 - Nov 15 | Barcelona | 199€ - 349€ | [@devopsbarcelona](https://twitter.com/devopsbarcelona) | [Form](https://devops.barcelona/call-for-papers) | Jun 30 |
 | [Tarugo Conf](https://trgcon.com) | Nov 14 - Nov 16 | Madrid | 250€ | [@tarugoconf](https://twitter.com/tarugoconf) | Invitation | N/A |
-| [Wey Wey Web](https://www.weyweyweb.com/) | Nov 21 - Nov 22 | Málaga | 150€ | [@WeyWeyWeb](https://twitter.com/WeyWeyWeb) | TBA | TBA |
+| [NetCore Conf](https://netcoreconf.com/) | Nov 22 | Madrid | Free | [@netcoreconf](https://twitter.com/netcoreconf) | N/A | N/A |
+| [Wey Wey Web](https://www.weyweyweb.com/) | Nov 27 - Nov 29 | Málaga | 150€ | [@WeyWeyWeb](https://twitter.com/WeyWeyWeb) | TBA | TBA |
 
 ## Conferencias sin fecha confirmada
 * [Kudos](https://openkudos.es)
@@ -76,12 +99,12 @@ Bienvenidos al calendario de Eventos Técnicos/Tecnológicos para España. El si
 | [AdaLovers Conf](https://www.adaloversconf.es/) | Sep 30 | Madrid | |
 | [Industria Conectada](https://www.industriaconectada40.gob.es) | Oct 2 - Oct 3 | Málaga | [@IConectada40](https://twitter.com/IConectada40) |
 | [Global Robot Expo](https://www.ifema.es/grex-world-congress) | Oct 4 - Oct 5 | Madrid | [@globalrobotexpo](https://twitter.com/globalrobotexpo) |
-| [Morcilla Conf](http://morcillaconf.es/) | Oct 6 - Oct 7 | Burgos | [@morcillaconf](https://twitter.com/morcillaconf) |
+| [Morcilla Conf*](http://morcillaconf.es/) | Oct 6 - Oct 7 | Burgos | [@morcillaconf](https://twitter.com/morcillaconf) |
 | [PyCon*](https://2023.es.pycon.org) | Oct 6 - Oct 8 | Tenerife | [@pycones](https://twitter.com/pycones) |
 | [Valencia Digital Summit*](https://valenciadigitalsummit.com/) | Oct 26 - Oct 27 | Valencia | [@VDS_event](https://twitter.com/VDS_event) |
-| [Software Crafters Barcelona](https://softwarecrafters.barcelona/) | Oct 27 - Oct 28 | Barcelona | [@bcnswcraft](https://twitter.com/bcnswcraft) |
-| [AsturCon](https://asturcon.tech/) | Nov 10 - Nov 11 | Oviedo | [@asturcontech](https://twitter.com/asturcontech) | 
-| [NetCore Conf](https://netcoreconf.com/) | Nov 17 | Madrid | [@netcoreconf](https://twitter.com/netcoreconf) |
+| [Software Crafters Barcelona*](https://softwarecrafters.barcelona/) | Oct 27 - Oct 28 | Barcelona | [@bcnswcraft](https://twitter.com/bcnswcraft) |
+| [AsturCon*](https://asturcon.tech/) | Nov 10 - Nov 11 | Oviedo | [@asturcontech](https://twitter.com/asturcontech) | 
+| [NetCore Conf*](https://netcoreconf.com/) | Nov 17 | Madrid | [@netcoreconf](https://twitter.com/netcoreconf) |
 | [Jump2Digital](https://barcelonadigitaltalent.com/jump2digital-2023/) | Nov 17 | Barcelona | [@bdtalent](https://twitter.com/bdtalent) |
 | [Wey Wey Web*](https://www.weyweyweb.com/) | Nov 23 - Nov 24 | Málaga | [@WeyWeyWeb](https://twitter.com/WeyWeyWeb) |
 | [Monkey Conf](http://www.monkeyconf.es/) | Dec 2 | Online | |

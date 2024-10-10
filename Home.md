@@ -55,7 +55,10 @@ Bienvenidos al calendario de Eventos Técnicos/Tecnológicos para España. El si
 | [eCongress Málaga](https://econgressmalaga.es/) | Jun 15 | Málaga | 35€ - 59€ | [@eCongressMalaga](https://twitter.com/eCongressMalaga) | N/A | N/A |
 | [OpenSouth Code](https://www.opensouthcode.org/conferences/opensouthcode2024) | Jun 21 - June 22 | Málaga | Free | No | N/A | N/A |
 | [CodeBeam](https://www.codebeamcorunha.es/en) | Jun 21 - Jun 22 | A Coruña | Free | [@CodeBEAMCorunha](https://twitter.com/CodeBEAMCorunha) | [Sessionize](https://sessionize.com/code-beam-corunha-2024/) | Jan 31 |
+| [DotNet Conference](https://dotnetconfspain.com/) | Jun 25 | Madrid | €20-€30 | [@dotNetConfSpain](https://twitter.com/dotNetConfSpain) | N/A | N/A |
+| [PAM](https://peopleware-agilemanagement.com/) | Jun 27 | Madrid | €89 | [@peoplewareagile](https://twitter.com/peoplewareagile) | N/A | N/A |
 | [Gamepolis](https://gamepolis.org/) | Jul 19 - Jul 21 | Málaga | 20€ - 50€ | [@gamepolis_org](https://twitter.com/gamepolis_org) | N/A | N/A |
+| [NSSpain](https://2024.nsspain.com/) | Sep 18 - Sep 19 | La Rioja | €349 | [@NSSpain](https://twitter.com/NSSpain) | N/A | N/A |
 | [DrupalCamp Spain](https://2024.drupalcamp.es) | Sep 18 - Sep 20 | Benidorm | 50€ | [@drupalcampspain](https://twitter.com/drupalcampspain) | N/A | N/A |
 | [Pulpo Con](https://pulpocon.es/#home) | Sep 19 - Sep 21 | Vigo | 80€-150€ | [@phpulpocon](https://twitter.com/phpulpocon) | N/A | N/A |
 | [React Alicante](https://reactalicante.es/) | Sep 19 - Sep 21 | Alicante | 180€- | [@reactalicante](https://twitter.com/reactalicante) | [Formulario](https://docs.google.com/forms/d/e/1FAIpQLSeBKq5w-LXajztJWlndwID81qJ15h3-ehxS-JrJLyUGKRXQpQ/viewform) | Mar 31, 2024 |
@@ -73,13 +76,13 @@ Bienvenidos al calendario de Eventos Técnicos/Tecnológicos para España. El si
 | [World Business Forum](https://www.wobi.com/wbf-madrid/) | Nov 12 - Nov 13 | Madrid | 1295€ - 1595€ | [@wobi_en](https://twitter.com/wobi_en) | N/A | N/A |
 | [Devops Barcelona](https://devops.barcelona/) | Nov 14 - Nov 15 | Barcelona | 199€ - 349€ | [@devopsbarcelona](https://twitter.com/devopsbarcelona) | [Form](https://devops.barcelona/call-for-papers) | Jun 30 |
 | [Tarugo Conf](https://trgcon.com) | Nov 14 - Nov 16 | Madrid | 250€ | [@tarugoconf](https://twitter.com/tarugoconf) | Invitation | N/A |
+| [NoCon Name Congress](https://www.noconname.org/) | Nov 18 - Nov 20 | Barcelona | €75 | [@noconname](https://twitter.com/noconname) | N/A | Oct 15 |
 | [NetCore Conf](https://netcoreconf.com/) | Nov 22 | Madrid | Free | [@netcoreconf](https://twitter.com/netcoreconf) | N/A | N/A |
 | [DotNet Málaga](https://dotnetmalaga.es/2024/) | Nov 23 | Málaga | Free | [@dotnetmalaga](https://twitter.com/dotnetmalaga) | N/A | N/A |
 | [Wey Wey Web](https://www.weyweyweb.com/) | Nov 27 - Nov 29 | Málaga | 150€ | [@WeyWeyWeb](https://twitter.com/WeyWeyWeb) | TBA | TBA |
 
 ## Conferencias sin fecha confirmada
 * [Kudos](https://openkudos.es)
-* [NoCon](https://www.noconname.org/)
 * [Madrid Games Week](http://madridgamesweek.com/en/home-en_en/)
 * [Big Things Spain](https://www.bigthingsconference.com)
 
@@ -88,13 +91,13 @@ Bienvenidos al calendario de Eventos Técnicos/Tecnológicos para España. El si
 | ----------- | ------ | ------ | ------- |
 | [Try It*](https://congresotryit.es/) | Mar 13 - Mar 17 | Madrid | [@tryit_upm](https://twitter.com/tryit_upm) |
 | [JS Day Canarias](https://jsdaycanarias.com/) | May 25 - May 28 | Tenerife | [@canariasjs](https://twitter.com/canariasjs) |
-| [PAM](https://peopleware-agilemanagement.com/) | Jun 15 | Madrid | [@peoplewareagile](https://twitter.com/peoplewareagile) |
+| [PAM*](https://peopleware-agilemanagement.com/) | Jun 15 | Madrid | [@peoplewareagile](https://twitter.com/peoplewareagile) |
 | [NoCode Fest](https://www.nocodefest.es/) | Jun 16 - Jun 17 | Valencia | |
-| [dotNET Conference](https://dotnetconfspain.com/) | Jun 29 | Madrid | [@dotNetConfSpain](https://twitter.com/dotNetConfSpain) |
+| [dotNET Conference*](https://dotnetconfspain.com/) | Jun 29 | Madrid | [@dotNetConfSpain](https://twitter.com/dotNetConfSpain) |
 | [NOS Day*](https://www.nosday.com/) | Jul 1 | Santiago | [@nosday](https://twitter.com/nosday) |
 | [Pulpo Con*](https://pulpocon.es/#home) | Sep 7 - Sep 9 | Vigo | [@phpulpocon](https://twitter.com/phpulpocon) |
 | [Scala Days](https://scaladays.org/) | Sep 12 - Sep 14 | Madrid | [@scaladays](https://twitter.com/scaladays) |
-| [NSSpain](https://2023.nsspain.com/) | Sep 14 - Sep 15 | La Rioja | [@NSSpain](https://twitter.com/NSSpain) |
+| [NSSpain*](https://2023.nsspain.com/) | Sep 14 - Sep 15 | La Rioja | [@NSSpain](https://twitter.com/NSSpain) |
 | [VLC Testing*](https://vlctesting.es/) | Sep 27 - Sep 28 | Valencia | [@ITI_TIC](https://twitter.com/ITI_TIC) |
 | [React Alicante*](https://reactalicante.es/) | Sep 28 - Sep 30 | Alicante | [@reactalicante](https://twitter.com/reactalicante) |
 | [AdaLovers Conf](https://www.adaloversconf.es/) | Sep 30 | Madrid | |

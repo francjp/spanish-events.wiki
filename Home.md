@@ -74,6 +74,7 @@ Bienvenidos al calendario de Eventos Técnicos/Tecnológicos para España. El si
 | [Devops Barcelona](https://devops.barcelona/) | Nov 14 - Nov 15 | Barcelona | 199€ - 349€ | [@devopsbarcelona](https://twitter.com/devopsbarcelona) | [Form](https://devops.barcelona/call-for-papers) | Jun 30 |
 | [Tarugo Conf](https://trgcon.com) | Nov 14 - Nov 16 | Madrid | 250€ | [@tarugoconf](https://twitter.com/tarugoconf) | Invitation | N/A |
 | [NetCore Conf](https://netcoreconf.com/) | Nov 22 | Madrid | Free | [@netcoreconf](https://twitter.com/netcoreconf) | N/A | N/A |
+| [DotNet Málaga](https://dotnetmalaga.es/2024/) | Nov 23 | Málaga | Free | [@dotnetmalaga](https://twitter.com/dotnetmalaga) | N/A | N/A |
 | [Wey Wey Web](https://www.weyweyweb.com/) | Nov 27 - Nov 29 | Málaga | 150€ | [@WeyWeyWeb](https://twitter.com/WeyWeyWeb) | TBA | TBA |
 
 ## Conferencias sin fecha confirmada

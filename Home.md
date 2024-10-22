@@ -9,12 +9,14 @@ Bienvenidos al calendario de Eventos Técnicos/Tecnológicos para España. El si
 | [Wasm IO](https://wasmio.tech/) | Mar 27 - Mar 28 | Barcelona | €297 | [@wasm_io](https://x.com/wasm_io) | [PaperCall](https://www.papercall.io/wasmio25) | Dec 22, 2024 |
 | [CommitConf](https://2025.commit-conf.com/) | Apr 4 - Apr 5 | Madrid | €90 | [@commitconf](https://www.twitter.com/commitconf) | [Koliseo](https://koliseo.com/commit/commit-conf-2025/sessions) | Nov 10, 2024 |
 | [E-Show Barcelona](https://eshow.es/barcelona) | Apr 9 - Apr 10 | Barcelona | N/A | [@eShowesp](https://twitter.com/eShowesp) | N/A | N/A |
+| [PyCamp España](https://pycamp.es/) | May 1 - May 4 | Sevilla | 250€ | [@PyCampES](https://twitter.com/PyCampES) | N/A | N/A |
 | [Evento Internacional de Datos](https://eventodedatos.com/) | May 8 - May 11 | Valencia | N/A | [@evento_de_datos](https://x.com/evento_de_datos) | [Sessionize](https://sessionize.com/evento-de-datos-valencia-mayo-2025) | Mar 31, 2025 |
 | [CIO & CISO Edge España](https://cio-edge.com/espana/) | May 9 | Madrid | € 200 | N/A | [Form](https://www.smartsurvey.co.uk/s/SAS4PA/) | N/A |
 | [Barcelona Cybersecurity Congress](https://www.barcelonacybersecuritycongress.com/) | May 13 - May 15 | Barcelona | N/A | [@bcncybercon](https://twitter.com/bcncybercon) | N/A | N/A |
 | [IoT Solutions World Congress](https://www.iotsworldcongress.com/) | May 13 - May 15 | Barcelona | N/A | [@IOTSWC](https://twitter.com/IOTSWC) | N/A | N/A |
 | [ExpoQA](http://www.expoqa.com/) | May 20 - May 22 | Madrid | €549 | [@expoqa](https://twitter.com/expoqa) | [TypeForm](https://3lkv850dndw.typeform.com/to/FRh9qle9?typeform-source=expoqa.eu) | Oct 31, 2024 |
 | [Spring IO](https://2024.springio.net) | May 21 - May 23 | Barcelona | 399€ - 579€ | [@spring_io](https://twitter.com/spring_io) | N/ A | N/A |
+| [La Product Conf](https://www.laproductconf.com/madrid/lpc) | May 22 | Madrid | 250€ - 350€ | No | [Typeform](https://laproductconf.typeform.com/cfs-lpcmad24-1)| N/A |
 | [South Summit](https://www.southsummit.co/) | Jun 4 - Jun 6 | Madrid | €214 | [@south_summit](https://twitter.com/south_summit) | N/A | N/A |
 | [Digital Enterprise Summit](https://www.des-show.com) | Jun 10 - Jun 12 | Málaga | €60 | [@DES_show](https://twitter.com/DES_show) | N/A | N/A |
 | [eCongress Málaga](https://econgressmalaga.es) | Jun 20 | Málaga | €49 | [@eCongressMalaga](https://twitter.com/eCongressMalaga) | N/A | N/A |

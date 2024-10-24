@@ -10,6 +10,7 @@ Bienvenidos al calendario de Eventos Técnicos/Tecnológicos para España. El si
 | [CommitConf](https://2025.commit-conf.com/) | Apr 4 - Apr 5 | Madrid | €90 | [@commitconf](https://www.twitter.com/commitconf) | [Koliseo](https://koliseo.com/commit/commit-conf-2025/sessions) | Nov 10, 2024 |
 | [E-Show Barcelona](https://eshow.es/barcelona) | Apr 9 - Apr 10 | Barcelona | N/A | [@eShowesp](https://twitter.com/eShowesp) | N/A | N/A |
 | [PyCamp España](https://pycamp.es/) | May 1 - May 4 | Sevilla | 250€ | [@PyCampES](https://twitter.com/PyCampES) | N/A | N/A |
+| [OpenExpo](https://openexpoeurope.com/es/) | May 8 | Madrid | "Free" | [@OpenExpoEurope](https://twitter.com/OpenExpoEurope) | N/A | N/A |
 | [Evento Internacional de Datos](https://eventodedatos.com/) | May 8 - May 11 | Valencia | N/A | [@evento_de_datos](https://x.com/evento_de_datos) | [Sessionize](https://sessionize.com/evento-de-datos-valencia-mayo-2025) | Mar 31, 2025 |
 | [CIO & CISO Edge España](https://cio-edge.com/espana/) | May 9 | Madrid | € 200 | N/A | [Form](https://www.smartsurvey.co.uk/s/SAS4PA/) | N/A |
 | [Barcelona Cybersecurity Congress](https://www.barcelonacybersecuritycongress.com/) | May 13 - May 15 | Barcelona | N/A | [@bcncybercon](https://twitter.com/bcncybercon) | N/A | N/A |

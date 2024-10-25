@@ -81,8 +81,10 @@ Bienvenidos al calendario de Eventos Técnicos/Tecnológicos para España. El si
 | [World Business Forum](https://www.wobi.com/wbf-madrid/) | Nov 12 - Nov 13 | Madrid | 1295€ - 1595€ | [@wobi_en](https://twitter.com/wobi_en) | N/A | N/A |
 | [Devops Barcelona](https://devops.barcelona/) | Nov 14 - Nov 15 | Barcelona | 199€ - 349€ | [@devopsbarcelona](https://twitter.com/devopsbarcelona) | [Form](https://devops.barcelona/call-for-papers) | Jun 30 |
 | [Tarugo Conf](https://trgcon.com) | Nov 14 - Nov 16 | Madrid | 250€ | [@tarugoconf](https://twitter.com/tarugoconf) | Invitation | N/A |
+| [GenAI Summit](https://www.eventbrite.es/e/entradas-gen-ai-summit-1053118308209) | Nov 15 - Nov 16 | Valencia | Free | [@my_tech_plan](https://www.twitter.com/my_tech_plan) | N/A | N/A |
 | [NoCon Name Congress](https://www.noconname.org/) | Nov 18 - Nov 20 | Barcelona | €75 | [@noconname](https://twitter.com/noconname) | N/A | Oct 15 |
 | [NetCore Conf](https://netcoreconf.com/) | Nov 22 | Madrid | Free | [@netcoreconf](https://twitter.com/netcoreconf) | N/A | N/A |
+| [Xops Conference](https://xopsconference.com/) | Nov 22 - Nov 23 | Madrid | €45 | N/A | N/A | N/A |
 | [DotNet Málaga](https://dotnetmalaga.es/2024/) | Nov 23 | Málaga | Free | [@dotnetmalaga](https://twitter.com/dotnetmalaga) | N/A | N/A |
 | [Wey Wey Web](https://www.weyweyweb.com/) | Nov 27 - Nov 29 | Málaga | 150€ | [@WeyWeyWeb](https://twitter.com/WeyWeyWeb) | TBA | TBA |
 

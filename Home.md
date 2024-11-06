@@ -22,6 +22,7 @@ Bienvenidos al calendario de Eventos Técnicos/Tecnológicos para España. El si
 | [Digital Enterprise Summit](https://www.des-show.com) | Jun 10 - Jun 12 | Málaga | €60 | [@DES_show](https://twitter.com/DES_show) | N/A | N/A |
 | [eCongress Málaga](https://econgressmalaga.es) | Jun 20 | Málaga | €49 | [@eCongressMalaga](https://twitter.com/eCongressMalaga) | N/A | N/A |
 | [OpenSouth Code](https://www.opensouthcode.org/conferences/opensouthcode2024) | June 20 - Jun 21 | Málaga | Free | [@opensouthcode](https://twitter.com/opensouthcode) | N/A | N/A |
+| [DevBCN](https://www.devbcn.com/) | Jul 9 - Jul 10 | Barcelona | 250€ | [@jbcnconf](https://twitter.com/jbcnconf/) | N/A | N/A |
 
 ## Eventos 2024
 

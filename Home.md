@@ -6,6 +6,7 @@ Bienvenidos al calendario de Eventos Técnicos/Tecnológicos para España. El si
 | [Bilbo Stack](https://bilbostack.com/) | Jan 25 | Bilbao | N/A | [@BilboStack](https://twitter.com/BilboStack) | N/A | N/A |
 | [Jconf España](https://www.jsconf.es/) | Mar 1 | Madrid | €130 | [@midudev](https://twitter.com/midudev) | [Application](https://tally.so/r/3xyl4v) | Nov 18, 2024 |
 | [T3chFest](https://t3chfest.es/en/) | Mar 13 - Mar 14 | Madrid | €6 | [@t3chfest](https://twitter.com/t3chfest) | [Page](https://t3chfest.es/2025/en/call-for-talks) | Nov 24, 2024 |
+| [Try It](https://congresotryit.es/) | Mar 17 - Mar 22 | Madrid | Free? | [@tryit_upm](https://twitter.com/tryit_upm) | N/A | N/A |
 | [Wasm IO](https://wasmio.tech/) | Mar 27 - Mar 28 | Barcelona | €297 | [@wasm_io](https://x.com/wasm_io) | [PaperCall](https://www.papercall.io/wasmio25) | Dec 22, 2024 |
 | [CommitConf](https://2025.commit-conf.com/) | Apr 4 - Apr 5 | Madrid | €90 | [@commitconf](https://www.twitter.com/commitconf) | [Koliseo](https://koliseo.com/commit/commit-conf-2025/sessions) | Nov 10, 2024 |
 | [E-Show Barcelona](https://eshow.es/barcelona) | Apr 9 - Apr 10 | Barcelona | N/A | [@eShowesp](https://twitter.com/eShowesp) | N/A | N/A |
@@ -15,14 +16,31 @@ Bienvenidos al calendario de Eventos Técnicos/Tecnológicos para España. El si
 | [CIO & CISO Edge España](https://cio-edge.com/espana/) | May 9 | Madrid | € 200 | N/A | [Form](https://www.smartsurvey.co.uk/s/SAS4PA/) | N/A |
 | [Barcelona Cybersecurity Congress](https://www.barcelonacybersecuritycongress.com/) | May 13 - May 15 | Barcelona | N/A | [@bcncybercon](https://twitter.com/bcncybercon) | N/A | N/A |
 | [IoT Solutions World Congress](https://www.iotsworldcongress.com/) | May 13 - May 15 | Barcelona | N/A | [@IOTSWC](https://twitter.com/IOTSWC) | N/A | N/A |
+| [J on the Beach](https://jonthebeach.com/) | May 14 - May 16 | Malaga | 150€ - 300€ | [@jotb22](https://twitter.com/jotb22) | [Google Form](https://docs.google.com/forms/d/e/1FAIpQLSdeZM1qf2fuLaXj06R4BA4dbh0mE8O2kly3vVaR6928xJfXvQ/viewform) | N/A |
+| [Codemotion](https://conferences.codemotion.com/madrid2025/) | May 20 - May 21 | Madrid | 69€ - 250€ | [@CodemoMadrid](https://twitter.com/CodemoMadrid/) | [Sessionize](https://sessionize.com/codemotion-madrid-2025/) | Feb 16 |
 | [ExpoQA](http://www.expoqa.com/) | May 20 - May 22 | Madrid | €549 | [@expoqa](https://twitter.com/expoqa) | [TypeForm](https://3lkv850dndw.typeform.com/to/FRh9qle9?typeform-source=expoqa.eu) | Oct 31, 2024 |
 | [Spring IO](https://2024.springio.net) | May 21 - May 23 | Barcelona | 399€ - 579€ | [@spring_io](https://twitter.com/spring_io) | N/ A | N/A |
 | [La Product Conf](https://www.laproductconf.com/madrid/lpc) | May 22 | Madrid | 250€ - 350€ | No | [Typeform](https://laproductconf.typeform.com/cfs-lpcmad24-1)| N/A |
 | [South Summit](https://www.southsummit.co/) | Jun 4 - Jun 6 | Madrid | €214 | [@south_summit](https://twitter.com/south_summit) | N/A | N/A |
 | [Digital Enterprise Summit](https://www.des-show.com) | Jun 10 - Jun 12 | Málaga | €60 | [@DES_show](https://twitter.com/DES_show) | N/A | N/A |
+| [Valencia Tech Fest](https://vlctechfest.org/es/) | Jun 14 | Valencia | Free | [@vlctechfest](https://twitter.com/vlctechfest) | [Form](https://forms.gle/K6gybVVLLubarQoU8) | May 8, 2025 |
 | [eCongress Málaga](https://econgressmalaga.es) | Jun 20 | Málaga | €49 | [@eCongressMalaga](https://twitter.com/eCongressMalaga) | N/A | N/A |
 | [OpenSouth Code](https://www.opensouthcode.org/conferences/opensouthcode2024) | June 20 - Jun 21 | Málaga | Free | [@opensouthcode](https://twitter.com/opensouthcode) | N/A | N/A |
+| [Pamplona Software Crafters](https://pamplonaswcraft.com/) | Jun 26 - Jun 27 | Pamplona | € 300 | [@pamplonaswcraft](https://twitter.com/pamplonaswcraft)| N/A | N/A |
 | [DevBCN](https://www.devbcn.com/) | Jul 9 - Jul 10 | Barcelona | 250€ | [@jbcnconf](https://twitter.com/jbcnconf/) | N/A | N/A |
+| [Morcilla Conf](http://morcillaconf.es/) | Sep 26 - Sep 27 | Burgos | Free? | [@morcillaconf](https://twitter.com/morcillaconf) | [Form](https://docs.google.com/forms/d/e/1FAIpQLSdOKypiUt6tj4PlJmj4xI2tFh1rY3PSk4dNx_I_xyXOGfIhEw/viewform) | May 31, 2025 |
+| [NOS Day](https://www.nosday.com/) | Sep 27 | Santiago | 45€ - 65€ | [@nosday](https://twitter.com/nosday) | N/A | N/A |
+| [Extremadura Digital Day](https://extremaduradigitalday.com/) | Sep 27 | Cáceres | No Info | [@extredigitalday](https://twitter.com/extredigitalday) | [Papercall](https://www.papercall.io/extremadura-digital-day) | May 15, 2025 |
+| [VLC Testing](https://vlctesting.es/) | Oct 1 - Oct 2 | Valencia | N/A | [@ITI_TIC](https://twitter.com/ITI_TIC) | [Formulario](https://vlctesting.es/call-for-speakers/) | May 8, 2025 |
+| [React Alicante](https://reactalicante.es/) | Oct 2 - Oct 4 | Alicante | € 40 - € 180 | [@reactalicante](https://twitter.com/reactalicante) | [Formulario](https://docs.google.com/forms/d/e/1FAIpQLSeNDza6YtZMa911toRWPIGUWsevxk2GP6C5-ck0AX-yz5oN9Q/viewform) | Mar 31, 2025 |
+| [Global Software Architecture Summit](https://gsas.io/) | Oct 13 - Oct 15 | Barcelona | € 450 | [@gsas_io](https://twitter.com/gsas_io) | N/A | N/A |
+| [European Blockchain Convention](https://eblockchainconvention.com/european-blockchain-convention-11/) | Oct 16 - Oct 17 | Barcelona | € 500 | [@EBlockchainCon](https://twitter.com/EBlockchainCon) | N/A | N/A |
+| [Valencia Digital Summit](https://valenciadigitalsummit.com/) | Oct 22 - Oct 23 | Valencia | 49€-199€ | [@VDS_event](https://twitter.com/VDS_event) | [Typeform](https://vds.tech/call-for-speakers-registration/) | Jun 15, 2025 |
+| [Software Crafters Barcelona](https://softwarecrafters.barcelona/) | Oct 24 - Oct 25 | Barcelona | €150 | [@bcnswcraft](https://twitter.com/bcnswcraft) | N/A | N/A |
+| [Madrid Tech Show](https://www.madridtechshow.es/) | Oct 29 - Oct 30 | Madrid | N/A | [@MadridTechShow](https://twitter.com/MadridTechShow) | Paid/Invitation | N/A |
+| [Devops Barcelona](https://devops.barcelona/) | Nov 4 - Nov 5 | Barcelona | 249€ - 349€ | [@devopsbarcelona](https://twitter.com/devopsbarcelona) | [Form](https://devops.barcelona/call-for-papers) | Jul 15, 2025 |
+| [AsturCon](https://asturcon.tech/) | Nov 8 - Nov 9 | Oviedo | € 40 | [@asturcontech](https://twitter.com/asturcontech) | [PaperCall](https://www.papercall.io/asturcontech25) | Jul 1, 2025 |
+| [World Business Forum](https://www.wobi.com/wbf-madrid/) | Nov 12 - Nov 13 | Madrid | € 1650 - € 3000 | [@wobi_en](https://twitter.com/wobi_en) | N/A | N/A |
 
 ## Eventos 2024
 

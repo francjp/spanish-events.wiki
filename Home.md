@@ -41,6 +41,8 @@ Bienvenidos al calendario de Eventos Técnicos/Tecnológicos para España. El si
 | [Devops Barcelona](https://devops.barcelona/) | Nov 4 - Nov 5 | Barcelona | 249€ - 349€ | [@devopsbarcelona](https://twitter.com/devopsbarcelona) | [Form](https://devops.barcelona/call-for-papers) | Jul 15, 2025 |
 | [AsturCon](https://asturcon.tech/) | Nov 8 - Nov 9 | Oviedo | € 40 | [@asturcontech](https://twitter.com/asturcontech) | [PaperCall](https://www.papercall.io/asturcontech25) | Jul 1, 2025 |
 | [World Business Forum](https://www.wobi.com/wbf-madrid/) | Nov 12 - Nov 13 | Madrid | € 1650 - € 3000 | [@wobi_en](https://twitter.com/wobi_en) | N/A | N/A |
+| [Nerdearla](https://nerdearla.es/es/) | Nov 13 - Nov 15 | Madrid | Free | [@nerdearla](https://twitter.com/nerdearla) | [Sessionize](https://sessionize.com/n25es) | Jul 13, 2025 |
+| [X Ops Conference](https://xopsconference.com) | Nov 21 | Madrid | 50€ - 100€ | N/A | N/A | N/A |
 
 ## Eventos 2024
 
